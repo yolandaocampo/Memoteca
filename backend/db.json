@@ -1,0 +1,40 @@
+{
+  "pensamentos": [
+    {
+      "conteudo": "  A frase mais prejudicial da linguagem é: 'Sempre foi feito deste jeito'.",
+      "autoria": "Grace Hopper",
+      "id": "c1z5cVMcPE4"
+    },
+    {
+      "conteudo": "          Eu sempre estive mais interessada no futuro do que no passado.",
+      "autoria": "Grace Hopper",
+      "id": "mh5LmoAdq4Y"
+    },
+    {
+      "conteudo": "          Eu não sou uma princesa. Eu sou uma Rainha, e posso dar conta das coisas sozinha.",
+      "autoria": "Princesa Fiona (Shrek)",
+      "id": "LaFT89MU8DM"
+    },
+    {
+      "conteudo": "          Eu não sou um plano de fundo e, com certeza, não sou uma segunda opção.",
+      "autoria": "Blair Waldorf (Gossip Girl)",
+      "id": "c7hF4QvduyY"
+    },
+    {
+      "conteudo": "          São as nossas escolhas que revelam o que realmente somos, muito mais do que as nossas qualidades.",
+      "autoria": "Alvo Dumbledore (Harry Potter)",
+      "id": "9uUo5RTHlHA"
+    },
+    {
+      "conteudo": "          Eu não estou mais aceitando as coisas que não posso mudar. Estou mudando as coisas que não posso aceitar.",
+      "autoria": "Angela Davis",
+      "id": "SflZdhVnGmg"
+    },
+    {
+      "conteudo": "          Defina o sucesso nos seus próprios termos, alcance-o pelas suas próprias regras e construa uma vida da qual se orgulhe.",
+      "autoria": "Anne Sweeney",
+      "id": "VC99W4gl2Yo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
