@@ -1,53 +1,43 @@
-🇧🇷 VERSÃO EM PORTUGUÊS
+# Thoughts Manager (Gerenciador de Pensamentos)
 
 Uma aplicação web dinâmica desenvolvida para dominar arquitetura frontend assíncrona, boas práticas de código limpo e o ciclo completo de gerenciamento CRUD.
 
-Este projeto foi inicialmente concebido em conjunto com o curso especializado "JavaScript: implementando CRUD com requisições HTTP" da Alura. Contudo, visando atingir os critérios técnicos e a autonomia exigida pelo mercado internacional de tecnologia, expandi o projeto de forma independente, otimizando os fluxos de requisição e implementando regras estruturais focadas na experiência do usuário (UX).
-
-🌟 Funcionalidades Avançadas e Independentes
-Indo além do escopo inicial proposto em aula, planejei e programei as seguintes evoluções de arquitetura:
-
-Estado Vazio Dinâmico (Empty State UX): Desenvolvi uma verificação lógica que monitora o retorno da API. Caso o mural esteja vazio, a aplicação intercepta o fluxo, limpa os elementos antigos e renderiza dinamicamente uma ilustração customizada de aviso. Isso impede telas em branco e garante uma interface amigável.
-
-Migração de Camada HTTP (Fetch para Axios): Refatorei todo o ecossistema de requisições de rede trocando o Fetch API nativo pelo Axios. Escolha estratégica para centralizar o tratamento global de falhas e automatizar a serialização de payloads de dados, eliminando o uso manual de JSON.stringify e .json().
-
-Fluxo Seguro de Reset de Formulário: Implementei listeners especializados para limpar de forma segura os IDs internos ocultos quando a ação de edição é cancelada pelo usuário, protegendo a integridade do banco de dados contra envios duplicados.
-
-🛠️ Tecnologias e Conceitos Técnicos Aplicados
-JavaScript Puro Avançado (ES6+): Código limpo estruturado através de módulos nativos integrados com sintaxe import / export.
-
-Fluxo Assíncrono com Axios: Integração completa baseada no padrão de métodos do protocolo HTTP (GET, POST, PUT, DELETE) gerenciados via sintaxe moderna de async/await.
-
-Manipulação Avançada do DOM: Renderização e modificação de componentes visuais em tempo real, gerados inteiramente com base nos dados do servidor remoto, sem necessidade de recarregar a página.
-
-🚀 Como Executar a Infraestrutura Localmente
-Como a aplicação se conecta a um microsserviço de backend simulado, é necessário inicializar o servidor de banco de dados junto com a interface do usuário.
-
-Pré-requisitos
-Certifique-se de ter o ambiente do Node.js previamente instalado na sua máquina.
-
-Passo 1: Inicializar a API REST Local
-Abra o terminal do seu sistema operacional diretamente na pasta raiz do projeto.
-
--Instale o pacote global do servidor simulado se ainda não o possuir na máquina:
-
----npm install -g json-server
-
--Inicialize o serviço de banco de dados baseado no arquivo local de esquemas na porta 3001:
-
----json-server --watch db.json --port 3001
-Nota: A arquitetura do código frontend está programada para se conectar especificamente ao endereço http://localhost:3001.
-
-Passo 2: Inicializar o Frontend
-Abra a pasta do projeto no VS Code.
-
-Clique com o botão direito no arquivo index.html e selecione a opção Open with Live Server.
-
-O projeto carregará automaticamente no seu navegador padrão!
-
-# Thoughts Manager (Gerenciador de Pensamentos)
+Este projeto foi inicialmente concebido em conjunto com o curso especializado **"JavaScript: implementando CRUD com requisições HTTP"** da **Alura**. Contudo, visando atingir os critérios técnicos e a autonomia exigida pelo mercado de tecnologia, expandi o projeto de forma independente, otimizando os fluxos de requisição e implementando regras estruturais focadas na experiência do usuário (UX).
 
 ---
+
+### 🌟 Funcionalidades Avançadas e Independentes
+
+Indo além do escopo inicial proposto em aula, planejei e programei as seguintes evoluções de arquitetura:
+
+* **Estado Vazio Dinâmico (Empty State UX):** Desenvolvi uma verificação lógica que monitora o retorno da API. Caso o mural esteja vazio, a aplicação intercepta o fluxo, limpa os elementos antigos e renderiza dinamicamente uma ilustração customizada de aviso. Isso impede telas em branco e garante uma interface amigável.
+* **Migração de Camada HTTP (Fetch para Axios):** Refatorei todo o ecossistema de requisições de rede trocando o Fetch API nativo pelo **Axios**. Escolha estratégica para centralizar o tratamento global de falhas e automatizar a serialização de payloads de dados, eliminando o uso manual de `JSON.stringify` e `.json()`.
+* **Fluxo Seguro de Reset de Formulário:** Implementei listeners especializados para limpar de forma segura os IDs internos ocultos quando a ação de edição é cancelada pelo usuário, protegendo a integridade do banco de dados contra envios duplicados.
+
+---
+
+### 🛠️ Tecnologias e Conceitos Técnicos Aplicados
+
+* **JavaScript Puro Avançado (ES6+):** Código limpo estruturado através de módulos nativos integrados com sintaxe `import / export`.
+* **Fluxo Assíncrono com Axios:** Integração completa baseada no padrão de métodos do protocolo HTTP (`GET`, `POST`, `PUT`, `DELETE`) gerenciados via sintaxe moderna de `async/await`.
+* **Manipulação Avançada do DOM:** Renderização e modificação de componentes visuais em tempo real, gerados inteiramente com base nos dados do servidor remoto, sem necessidade de recarregar a página.
+
+---
+
+### 🚀 Como Executar a Infraestrutura Localmente
+
+Como a aplicação se conecta a um microsserviço de backend simulado, é necessário inicializar o servidor de banco de dados junto com a interface do usuário.
+
+#### Pré-requisitos
+Certifique-se de ter o ambiente do [Node.js](https://nodejs.org/) previamente instalado na sua máquina.
+
+#### Passo 1: Inicializar a API REST Local
+1. Abra o terminal do seu sistema operacional diretamente na pasta raiz do projeto.
+2. Instale o pacote global do servidor simulado se ainda não o possuir na máquina:
+   ```bash
+   npm install -g json-server
+
+--
 
 ## 🇺🇸 ENGLISH VERSION
 
