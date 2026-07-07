@@ -1,4 +1,5 @@
 🇧🇷 VERSÃO EM PORTUGUÊS
+
 Uma aplicação web dinâmica desenvolvida para dominar arquitetura frontend assíncrona, boas práticas de código limpo e o ciclo completo de gerenciamento CRUD.
 
 Este projeto foi inicialmente concebido em conjunto com o curso especializado "JavaScript: implementando CRUD com requisições HTTP" da Alura. Contudo, visando atingir os critérios técnicos e a autonomia exigida pelo mercado internacional de tecnologia, expandi o projeto de forma independente, otimizando os fluxos de requisição e implementando regras estruturais focadas na experiência do usuário (UX).
